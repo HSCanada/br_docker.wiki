@@ -12,3 +12,6 @@ Setup Dev repos
 * br_docker
 * docker_lab
 
+
+Setup netoworking
+* use dnsmasq for hosts and certs
