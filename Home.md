@@ -32,5 +32,8 @@ Setup work Docker-Compose
 Test redemin - works?
 Save images..
 
-* add pluggins
+Add pluggins (painful)
+* readup on forgo docker pipeline
+* follow [this](https://github.com/bitnami/containers/tree/main/bitnami/redmine)
+
 
