@@ -18,4 +18,19 @@ Setup netoworking
 
 Setup work Docker-Compose
 * use bitnamilegacy for redmine and wiki
- 
+* edit docker-compose to create pg database only
+* elevate bn_redmine to superuser
+* copy back to temp 
+ docker cp redmine20260214.sql br_docker-postgresql-1:/tmp
+ docker exec -it br_docker-postgresql-1 /bin/bash
+* restore database
+ psql -U postgres -d bitnami_redmine
+ ALTER USER bn_redmine WITH SUPERUSER;
+ cd /tmp/
+ psql -U bn_redmine -d bitnami_redmine -f redmine20260214.sql 
+* edit docker-compose to create redmine 
+Test redemin - works?
+Save images..
+
+* add pluggins
+
