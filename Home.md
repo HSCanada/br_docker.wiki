@@ -5,8 +5,6 @@ Setup Dev tools
 * install MS Code / Linux Windows Subsystem, [wls](https://learn.microsoft.com/en-us/windows/wsl/setup/environment)
 ** remote dev extension pack
 ** git for wls
-* install [dnsmasq](https://valh.io/p/workaround-for-broken-dns-in-wsl2/#:~:text=server=/mycompany.internal/,automatically%20at%20wsl%20start%20(hacky))
-** note need to use work dns as public is blocked
 
 Setup Dev repos
 * br_docker
@@ -14,4 +12,10 @@ Setup Dev repos
 
 
 Setup netoworking
-* use dnsmasq for hosts and certs
+* use pfSense host overrides for split DNS
+* use nginx proxy manager for reverse proxy
+* use dockhand to manage
+
+Setup work Docker-Compose
+* use bitnamilegacy for redmine and wiki
+ 
