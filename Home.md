@@ -37,3 +37,12 @@ Add pluggins (painful)
 * follow [this](https://github.com/bitnami/containers/tree/main/bitnami/redmine)
 
 
+Core
+
+Redmine, Wiki
+
+Support
+GIT, Secrets
+
+
+
