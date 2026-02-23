@@ -73,7 +73,7 @@ docker compose up -d
 | http://hub.br-qa.hsa.ca | http://192.168.88.41:3002  |  |
 | http://wiki.br-qa.hsa.ca | http://192.168.88.41:8082|  |
 | http://jhub.br-qa.hsa.ca | http://192.168.88.41:8888 | websocket=yes |
-| http://home.br-qa.hsa.ca | http://192.168.88.41: |  |
+| http://home.br-qa.hsa.ca | http://192.168.88.41:8085 |  |
 
 
 ### stand up redmine
@@ -132,6 +132,9 @@ maintenance/run rebuildrecentchanges.php
 maintenance/run initSiteStats.php 
 exit
 ~~~
+4. fix logo
+    -
+    -
 
 ### stand up jupiter
 1. build jupyter
@@ -155,4 +158,8 @@ from decouple import Config, RepositoryEnv
 config = Config(RepositoryEnv('/home/jovyan/work/.env'))
 ~~~
 
+### stand up heimdal
+1. load apps
+2. fix logos
 
+    
