@@ -133,8 +133,9 @@ maintenance/run initSiteStats.php
 exit
 ~~~
 4. fix logo
-    -
-    -
+    - fix logo: set log to image file
+    - set Vector 2022 for dark mode
+    - fix main by rollback
 
 ### stand up jupiter
 1. build jupyter
