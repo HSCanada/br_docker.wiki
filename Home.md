@@ -1,4 +1,10 @@
 Welcome to the br_docker wiki!
+- [Setup OS](#setup-os)
+
+# Setup OS
+
+create vm
+
 
 # Setup Hardware
 ## Clone VM
