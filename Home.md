@@ -117,17 +117,18 @@ curl http://hub.br-qa.hsa.ca
 ### stand up wiki
 1. install 
     - set with below params
-
-> $wgServer = "http://wiki.br-qa.hsa.ca";
-> $wgDefaultSkin = "vector";
-> wfLoadExtension( 'CategoryTree' );
-> wfLoadExtension( 'Nuke' );
-> wfLoadExtension( 'PageImages' );
-> wfLoadExtension( 'ReplaceText' );
-> wfLoadExtension( 'SecureLinkFixer' );
-> wfLoadExtension( 'VisualEditor' );
-> wfLoadExtension( 'WikiEditor' );
-> wfLoadExtension( 'Cite' );
+~~~
+$wgServer = "http://wiki.br-qa.hsa.ca";
+$wgDefaultSkin = "vector";
+wfLoadExtension( 'CategoryTree' );
+wfLoadExtension( 'Nuke' );
+wfLoadExtension( 'PageImages' );
+wfLoadExtension( 'ReplaceText' );
+wfLoadExtension( 'SecureLinkFixer' );
+wfLoadExtension( 'VisualEditor' );
+wfLoadExtension( 'WikiEditor' );
+wfLoadExtension( 'Cite' );
+~~~
 
 2. load LocalSettings.php
 3. migrate pages
